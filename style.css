@@ -1,0 +1,41 @@
+body {
+  margin: 0;
+  color: white;
+}
+
+body>div{
+  background-color: #283345;
+  width: 300px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.input{
+  position: relative;
+  height: 50px;
+}
+
+span{
+  position: absolute;
+  right: 0;
+  font-size: 30px;
+}
+
+.btn-calc {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+button {
+  background-color: #283345;
+  color: white;
+  border: none;
+  box-shadow: 0 0 10px 2px black;
+  padding: 20px 0;
+}
+
+.btn-span{
+  grid-column: 1 / span 2;
+}
